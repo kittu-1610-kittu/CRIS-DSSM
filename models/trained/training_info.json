@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-12-29T14:54:37.568181",
+  "coins_trained": 79,
+  "model_dir": "F:\\CRIS-DSSM-main (2)\\CRIS-DSSM-main\\CRIS-DSSM-main\\models\\trained",
+  "sentiment_model": "ProsusAI/finbert",
+  "state_space_horizon": [
+    1,
+    3,
+    7
+  ],
+  "rolling_window": 14
+}
